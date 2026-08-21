@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Digital Clock & Stopwatch</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700&family=Share+Tech+Mono&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="app">
+      <section class="card clock-card" aria-labelledby="clock-heading">
+        <p class="eyebrow">Local time</p>
+        <h1 id="clock-heading" class="sr-only">Current time</h1>
+        <div class="clock-display" aria-live="polite">
+          <span id="hours">12</span>
+          <span class="colon">:</span>
+          <span id="minutes">00</span>
+          <span class="colon">:</span>
+          <span id="seconds">00</span>
+          <span id="ampm" class="ampm">AM</span>
+        </div>
+        <p id="date" class="date"></p>
+      </section>
+
+      <section class="card stopwatch-card" aria-labelledby="stopwatch-heading">
+        <div class="stopwatch-header">
+          <p class="eyebrow">Stopwatch</p>
+          <h2 id="stopwatch-heading" class="sr-only">Stopwatch</h2>
+        </div>
+        <p id="stopwatch" class="stopwatch-display" aria-live="polite">
+          00:00:00.00
+        </p>
+        <div class="controls">
+          <button id="startStopBtn" type="button" class="btn btn-primary">
+            Start
+          </button>
+          <button id="lapBtn" type="button" class="btn btn-ghost" disabled>
+            Lap
+          </button>
+          <button id="resetBtn" type="button" class="btn btn-ghost" disabled>
+            Reset
+          </button>
+        </div>
+        <ol id="laps" class="laps" aria-label="Lap times"></ol>
+      </section>
+    </main>
+    <script src="app.js"></script>
+  </body>
+</html>
